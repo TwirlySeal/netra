@@ -115,6 +115,7 @@ fn display(ip: &IpNet) {
                 println!("{:.2e}", 1u128 << (128 - net.prefix_len()));
             }
 
+            // For /128, first is the network address itself
             let first_assignable = if prefix_len == 128 {
                 network_addr
             } else {
@@ -127,5 +128,3 @@ fn display(ip: &IpNet) {
         },
     }
 }
-
-
